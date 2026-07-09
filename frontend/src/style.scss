@@ -1,0 +1,23 @@
+
+
+@use "./style/button.scss";
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    height: 100%;
+    background-color: #1c1c1c;
+    color:whitesmoke
+}
+
+body {
+    font-family: sans-serif;
+}
